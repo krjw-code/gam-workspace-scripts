@@ -1,0 +1,13 @@
+{
+  "domain": "nsedw.com",
+  "admin_email": "kwong@nsedw.com",
+  "drives_file": "./reports/drives.csv",
+  "audit_output": "./reports/audit_report.csv",
+  "remediation_log": "./reports/remediation_log.csv",
+  "stale_days": 90,
+  "flag_rules": {
+    "anyone_with_link": true,
+    "external_sharing": true
+  },
+  "dry_run": true
+}
